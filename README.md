@@ -41,29 +41,15 @@ Feel free to check out my work or get in touch:
   <img src="https://github-readme-stats.vercel.app/api?username=femboysarecut3&show_icons=true&theme=radical" alt="GitHub Stats" />
 </p>
 
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://octo-ring.com/"><img src="https://octo-ring.com/static/img/widget/top.png" width="99%" alt="Octo Ring logo"></a><br>
+        <a href="https://octo-ring.com/p/FemBoysAreCut3/prev"><img src="https://octo-ring.com/static/img/widget/prev.png" width="33%" alt="previous"></a><a href="https://octo-ring.com/p/FemBoysAreCut3/random"><img src="https://octo-ring.com/static/img/widget/random.png" width="33%" alt="random"></a><a href="https://octo-ring.com/p/FemBoysAreCut3/next"><img src="https://octo-ring.com/static/img/widget/next.png" width="33%" alt="next"></a><br>
+        <a href="https://octo-ring.com/"><img src="https://octo-ring.com/static/img/widget/bottom.png" width="99%" alt="check out other GitHub profiles in the Octo Ring"></a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-<p align="center">
-  <table align="center">
-    <tbody>
-      <tr>
-        <td align="center">
-          <a href="https://octo-ring.com/">
-            <img src="https://octo-ring.com/static/img/widget/top.png" width="99%" alt="Octo Ring logo">
-          </a>
-          <br>
-          <a href="https://octo-ring.com/p/FemBoysAreCut3/prev">
-            <img src="https://octo-ring.com/static/img/widget/prev.png" width="33%" alt="previous">
-          </a><a href="https://octo-ring.com/p/FemBoysAreCut3/random">
-            <img src="https://octo-ring.com/static/img/widget/random.png" width="33%" alt="random">
-          </a><a href="https://octo-ring.com/p/FemBoysAreCut3/next">
-            <img src="https://octo-ring.com/static/img/widget/next.png" width="33%" alt="next">
-          </a>
-          <br>
-          <a href="https://octo-ring.com/">
-            <img src="https://octo-ring.com/static/img/widget/bottom.png" width="99%" alt="check out other GitHub profiles in the Octo Ring">
-          </a>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-</p>
